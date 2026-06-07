@@ -1,0 +1,11 @@
+{
+  "name": "campus-backend",
+  "version": "1.0.0",
+  "main": "priorityInbox.js",
+  "scripts": {
+    "start": "node priorityInbox.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0"
+  }
+}
