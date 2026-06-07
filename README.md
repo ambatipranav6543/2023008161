@@ -86,7 +86,7 @@ React Frontend
 
 ↓
 
-Express Proxy Server
+Express  Server
 
 ↓
 
